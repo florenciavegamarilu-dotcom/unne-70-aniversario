@@ -594,49 +594,39 @@ h1 em {
 
 /* IMAGEN Y GIF */
 
+/* IMAGEN Y GIF */
+
 .educacion-grilla {
-
   display: grid;
-
   grid-template-columns: repeat(12, 1fr);
-
-  gap: 25px;
-
+  gap: 20px;
   align-items: center;
 }
 
 .educacion-imagen {
   grid-column: 1 / 8;
-  width: 115%;
+  width: 100%;
 }
 
 .educacion-imagen img {
-
   display: block;
-
   width: 100%;
   height: auto;
 }
-   .educacion-imagen img{
-  width:100%;
-}
 
 .educacion-animacion {
-
-  grid-column: 7 / 13;
-
+  grid-column: 8 / 13;
   width: 100%;
-
   display: flex;
-  align-items: stretch;
+  align-items: center;
   justify-content: center;
 }
 
 .educacion-animacion img {
-  display:block;
-  width:70%;
-  height:auto;
-  object-fit:contain;
+  display: block;
+  width: 65%;
+  height: auto;
+  object-fit: contain;
 }
 /* =========================================
    SEXTA SECCION
@@ -1033,6 +1023,15 @@ h1 em {
 
 /* LOGOS */
 
+.footer-logos {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: nowrap;
+}
+
 .footer-logos img {
 
   display: block;
@@ -1149,15 +1148,19 @@ h1 em {
     grid-template-columns: repeat(12, 1fr);
   }
 
-  .educacion-imagen {
-    grid-column: 2 / 7;
-  }
+.educacion-imagen {
+  grid-column: 2 / 7;
+  width: 100%;
+}
 
-  .educacion-animacion {
-    grid-column: 7 / 12;
-    margin-top: -60px;
-  }
+.educacion-animacion {
+  grid-column: 7 / 12;
+  margin-top: 0;
+}
 
+.educacion-animacion img {
+  width: 65%;
+}
 
   /* COMUNIDAD */
 
@@ -1427,12 +1430,15 @@ h1 em {
     gap: 25px;
   }
 
-  .footer-logos {
-    width: 100%;
-    justify-content: flex-start;
-    flex-wrap: wrap;
-    gap: 18px;
-  }
+.footer-logos {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 15px;
+}
 
   .footer-logos img {
     max-width: 110px;
@@ -1474,7 +1480,86 @@ h1 em {
 .cierre-destacado {
   font-size: 1.1667rem;
 }
+/* =========================================
+   ULTIMO AJUSTE: TITULOS Y TEXTOS CENTRADOS
+========================================= */
 
+/* TITULOS CENTRADOS */
+
+.regional h2,
+.alcance-titulo,
+.educacion-titulo,
+.comunidad-titulo,
+.camino-titulo,
+.cierre-titulo {
+  text-align: center;
+}
+
+
+/* CAJAS DE TEXTO MAS EXTENSAS Y CENTRADAS */
+
+.regional-contenido,
+.educacion-titulo,
+.educacion-descripcion,
+.educacion-destacada,
+.comunidad-titulo,
+.comunidad-descripcion,
+.comunidad-informe,
+.camino-titulo,
+.camino-descripcion,
+.cierre-titulo,
+.cierre-texto,
+.cierre-destacado {
+  grid-column: 2 / 12;
+  text-align: center;
+}
+
+
+/* SEGUNDA SECCION */
+
+.regional-contenido {
+  max-width: 1100px;
+  width: 100%;
+  justify-self: center;
+}
+
+
+/* TEXTO */
+
+.regional p,
+.educacion-descripcion,
+.educacion-destacada,
+.comunidad-descripcion,
+.comunidad-informe,
+.camino-descripcion,
+.cierre-texto,
+.cierre-destacado {
+  font-size: 1.1667rem;
+  line-height: 1.8;
+}
+
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+  .regional-contenido,
+  .educacion-titulo,
+  .educacion-descripcion,
+  .educacion-destacada,
+  .comunidad-titulo,
+  .comunidad-descripcion,
+  .comunidad-informe,
+  .camino-titulo,
+  .camino-descripcion,
+  .cierre-titulo,
+  .cierre-texto,
+  .cierre-destacado {
+    grid-column: 1 / 13;
+    text-align: center;
+  }
+
+}
 </style>
 </head>
 
