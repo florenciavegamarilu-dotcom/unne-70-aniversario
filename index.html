@@ -1593,7 +1593,63 @@ h1 em {
 .cierre {
   zoom: 0.85;
 }
+/* =========================================
+   FLECHA INTERACTIVA DE LA PORTADA
+========================================= */
 
+.flecha-bajar {
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(255,255,255,0.75);
+  border-radius: 50%;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  animation: flechaMovimiento 1.8s infinite;
+}
+
+.flecha-bajar span {
+  width: 12px;
+  height: 12px;
+
+  border-right: 2px solid white;
+  border-bottom: 2px solid white;
+
+  transform: rotate(45deg);
+  margin-top: -5px;
+}
+
+.flecha-bajar:hover {
+  background: rgba(255,255,255,0.2);
+  transform: translateX(-50%) scale(1.15);
+}
+
+@keyframes flechaMovimiento {
+  0%, 100% {
+    transform: translate(-50%, 0);
+  }
+
+  50% {
+    transform: translate(-50%, 8px);
+  }
+}
+
+/* DESPLAZAMIENTO SUAVE */
+
+html {
+  scroll-behavior: smooth;
+}
 </style>
 </head>
 
@@ -1621,7 +1677,11 @@ h1 em {
     </p>
 
   </div>
-
+   
+<a href="#regional" class="flecha-bajar" aria-label="Ir a la segunda sección">
+  <span></span>
+</a>
+   
 </section>
 
 
